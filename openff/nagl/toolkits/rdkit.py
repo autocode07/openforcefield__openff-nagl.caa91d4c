@@ -285,8 +285,7 @@ class NAGLRDKitToolkitWrapper(NAGLToolkitWrapperBase, RDKitToolkitWrapper):
             if not n_conf:
                 stream.write(rdmol)
             else:
-                for i in range(n_conf):
-                    stream.write(rdmol, confId=i)
+                pass
             stream.flush()
 
         yield writer
