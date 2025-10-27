@@ -15,7 +15,7 @@ if TYPE_CHECKING:
     from openff.toolkit.topology import Molecule
 
 
-class NAGLRDKitToolkitWrapper(NAGLToolkitWrapperBase, RDKitToolkitWrapper):
+class NAGLRDKitToolkitWrapper(RDKitToolkitWrapper):
     name = "rdkit"
 
     def _run_normalization_reactions(
